@@ -4,190 +4,163 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Git_A3D2-Classes1090 | Índex de Pràctiques</title>
-  <!-- Tipografies tècniques de Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Enllaç d'accessibilitat per saltar directament al contingut -->
+  <!-- Enllaç d'accessibilitat per a navegació amb teclat -->
   <a href="#contingut-principal" class="skip-link">Salta al contingut principal</a>
 
-  <!-- ================= CAPÇALERA (HERO BANNER) ================= -->
-  <header class="hero-header">
-    <div class="container hero-grid">
-      
-      <!-- Columna esquerra: Títols i metadades -->
-      <div class="hero-content">
-        <p class="terminal-prompt" aria-hidden="true">~/itb/1090 $ ./iniciar_index.sh</p>
+  <div class="app-layout">
+
+    <!-- ================= BARRA LATERAL ESQUERRA (NAVEGACIÓ FIXA) ================= -->
+    <header class="sidebar">
+      <div class="sidebar-top">
+        <p class="terminal-prompt" aria-hidden="true">
+          <span class="prompt-user">ruben@itb</span>:<span class="prompt-path">~/1090</span>$
+        </p>
         <h1>Git_A3D2-Classes1090</h1>
         <p class="subtitle">1090 – Realització de projectes multimèdia interactius</p>
-
-        <!-- Etiquetes informatives (Badges) -->
-        <ul class="badges-list" aria-label="Informació acadèmica">
-          <li class="badge"><strong>Curs:</strong> A3D2</li>
-          <li class="badge"><strong>Centre:</strong> Institut Tecnològic de Barcelona</li>
-          <li class="badge"><strong>Professor:</strong> Sergio Garrido</li>
-          <li class="badge badge-author"><strong>Autor:</strong> Rubén Sanz Miró</li>
-        </ul>
       </div>
 
-      <!-- Columna dreta: Arte ASCII decoratiu -->
-      <div class="hero-ascii" aria-hidden="true">
+      <!-- Suport visual ASCII -->
+      <div class="sidebar-ascii" aria-hidden="true">
 <pre>
-   ____ _ _        _    _____ ____ ____  
-  / ___(_) |_     / \  |___ /|  _ \___ \ 
- | |  _| | __|   / _ \   |_ \| | | |__) |
- | |_| | | |_   / ___ \ ___) | |_| / __/ 
-  \____|_|\__| /_/   \_\____/|____/_____|
-  =======================================
-   [ STATUS: ONLINE ]  [ MODE: 1090-DEV ]
++-----------------------+
+|   _   ___ ____ ___    |
+|  /_\ |__ |   \|_  )   |
+| / _ \ |_ \ |) |/ /    |
+|/_/ \_\___/___//___|   |
+| MOD: 1090 // ONLINE   |
++-----------------------+
 </pre>
       </div>
 
-    </div>
-  </header>
+      <!-- Menú de navegació directa a les pràctiques -->
+      <nav class="sidebar-nav" aria-label="Navegació per les pràctiques">
+        <p class="nav-label">// PRÀCTIQUES</p>
+        <ul>
+          <li><a href="#pr1_html"><span class="nav-num">[01]</span> pr1_html</a></li>
+          <li><a href="#pr2"><span class="nav-num">[02]</span> [pr2_nom]</a></li>
+          <li><a href="#pr3"><span class="nav-num">[03]</span> [pr3_nom]</a></li>
+        </ul>
+      </nav>
 
-  <!-- ================= CONTINGUT PRINCIPAL (GRAELLA DE TARGETES) ================= -->
-  <main id="contingut-principal" class="container">
-    
-    <section aria-labelledby="titol-blocs">
-      <h2 id="titol-blocs" class="section-title">
-        <span class="accent-gold">&gt;</span> Blocs temàtics i pràctiques
-      </h2>
-
-      <!-- Graella responsive (3 columnes en PC, 2 en tauleta, 1 en mòbil) -->
-      <div class="cards-grid">
-
-        <!-- ========== TARGETA 1 (Exemple preparat per personalitzar) ========== -->
-        <article class="card">
-          <div class="card-top">
-            <span class="tag">RA1 · AEA1</span>
-            <span class="ascii-mini" aria-hidden="true">[01]</span>
-          </div>
-
-          <h3>[Títol del Bloc Temàtic 1]</h3>
-          <p class="card-subtitle">[Subtítol o tema tècnic del bloc]</p>
-          <p class="card-desc">
-            [Breu descripció dels continguts treballats en aquest bloc i les tecnologies o conceptes aplicats.]
-          </p>
-
-          <!-- Llista d'enllaços amb rutes relatives a carpetes del repositori -->
-          <ul class="practices-list">
-            <li>
-              <a href="./bloc1/exercici-01/index.html">
-                <span class="arrow" aria-hidden="true">-&gt;</span> Exercici 01: [Nom de l'exercici]
-              </a>
-            </li>
-            <li>
-              <a href="./bloc1/practica-01/index.html">
-                <span class="arrow" aria-hidden="true">-&gt;</span> Pràctica 01: [Nom de la pràctica]
-              </a>
-            </li>
-          </ul>
-
-          <!-- Peu de targeta amb dos enllaços als extrems -->
-          <footer class="card-footer">
-            <a href="#" class="footer-link">[Apunts de classe]</a>
-            <a href="#" class="footer-link link-repo">[Repositori GitHub]</a>
-          </footer>
-        </article>
-
-        <!-- ========== TARGETA 2 (Exemple preparat per personalitzar) ========== -->
-        <article class="card">
-          <div class="card-top">
-            <span class="tag">RA2 · AEA2</span>
-            <span class="ascii-mini" aria-hidden="true">[02]</span>
-          </div>
-
-          <h3>[Títol del Bloc Temàtic 2]</h3>
-          <p class="card-subtitle">[Subtítol o tema tècnic del bloc]</p>
-          <p class="card-desc">
-            [Breu descripció dels continguts treballats en aquest bloc i les tecnologies o conceptes aplicats.]
-          </p>
-
-          <ul class="practices-list">
-            <li>
-              <a href="./bloc2/exercici-01/index.html">
-                <span class="arrow" aria-hidden="true">-&gt;</span> Exercici 01: [Nom de l'exercici]
-              </a>
-            </li>
-            <li>
-              <a href="./bloc2/practica-01/index.html">
-                <span class="arrow" aria-hidden="true">-&gt;</span> Pràctica 01: [Nom de la pràctica]
-              </a>
-            </li>
-          </ul>
-
-          <footer class="card-footer">
-            <a href="#" class="footer-link">[Apunts de classe]</a>
-            <a href="#" class="footer-link link-repo">[Repositori GitHub]</a>
-          </footer>
-        </article>
-
-        <!-- ========== TARGETA 3 (Exemple preparat per personalitzar) ========== -->
-        <article class="card">
-          <div class="card-top">
-            <span class="tag">RA3 · AEA3</span>
-            <span class="ascii-mini" aria-hidden="true">[03]</span>
-          </div>
-
-          <h3>[Títol del Bloc Temàtic 3]</h3>
-          <p class="card-subtitle">[Subtítol o tema tècnic del bloc]</p>
-          <p class="card-desc">
-            [Breu descripció dels continguts treballats en aquest bloc i les tecnologies o conceptes aplicats.]
-          </p>
-
-          <ul class="practices-list">
-            <li>
-              <a href="./bloc3/exercici-01/index.html">
-                <span class="arrow" aria-hidden="true">-&gt;</span> Exercici 01: [Nom de l'exercici]
-              </a>
-            </li>
-            <li>
-              <a href="./bloc3/practica-01/index.html">
-                <span class="arrow" aria-hidden="true">-&gt;</span> Pràctica 01: [Nom de la pràctica]
-              </a>
-            </li>
-          </ul>
-
-          <footer class="card-footer">
-            <a href="#" class="footer-link">[Apunts de classe]</a>
-            <a href="#" class="footer-link link-repo">[Repositori GitHub]</a>
-          </footer>
-        </article>
-
+      <!-- Metadades acadèmiques -->
+      <div class="sidebar-meta">
+        <ul class="badges-list" aria-label="Informació acadèmica">
+          <li class="badge"><span class="badge-key">CURS:</span> A3D2</li>
+          <li class="badge"><span class="badge-key">CENTRE:</span> Institut Tecnològic de Barcelona</li>
+          <li class="badge"><span class="badge-key">PROFESSOR:</span> Sergio Garrido</li>
+          <li class="badge badge-author"><span class="badge-key">AUTOR:</span> Rubén Sanz Miró</li>
+        </ul>
       </div>
-    </section>
+    </header>
 
-  </main>
+    <!-- ================= ÀREA DRETA: CONTINGUT + PEU DE PÀGINA ================= -->
+    <div class="main-wrapper">
+      
+      <main id="contingut-principal" class="main-content">
+        <section aria-labelledby="titol-practiques">
+          <div class="section-header">
+            <h2 id="titol-practiques">
+              <span class="gold-text">&gt;</span> Índex de pràctiques
+            </h2>
+            <span class="section-path" aria-hidden="true">dir: ./repositori/</span>
+          </div>
 
-  <!-- ================= PEU DE PÀGINA ================= -->
-  <footer class="site-footer">
-    <div class="container footer-content">
-      <div class="footer-ascii" aria-hidden="true">
-        /* ========================================================================== */
-      </div>
-      <div class="footer-grid">
-        <div class="footer-info">
-          <p><strong>Autor:</strong> Rubén Sanz Miró</p>
-          <p><strong>Contacte:</strong> <a href="mailto:[ruben.sanz.7e7@itb.cat]">[ruben.sanz.7e7@itb.cat]</a></p>
-          <p><strong>GitHub:</strong> <a href="https://github.com/[rubensanz7e7-arch]" target="_blank" rel="noopener noreferrer">github.com/[rubensanz7e7-arch]</a></p>
+          <!-- Graella responsive: 3 targetes per fila en PC, 2 en tauleta, 1 en mòbil -->
+          <div class="cards-grid">
+
+            <!-- ========== TARGETA 1: pr1_html ========== -->
+            <article id="pr1_html" class="card">
+              <div class="card-top">
+                <span class="card-index" aria-hidden="true">[01]</span>
+                <span class="folder-tag" aria-hidden="true">./pr1_html</span>
+              </div>
+
+              <h3>pr1_html</h3>
+
+              <div class="card-links">
+                <a href="./pr1_html/RubenSanzPortafoli.html" class="btn-practice">
+                  <span class="arrow" aria-hidden="true">-&gt;</span> Veure pràctica
+                </a>
+                <a href="https://github.com/rubensanz7e7-arch/Git_A3D2-Classes1090/tree/main/pr1_html" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                  Repositori ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- ========== TARGETA 2 (Plantilla per a la següent pràctica) ========== -->
+            <article id="pr2" class="card">
+              <div class="card-top">
+                <span class="card-index" aria-hidden="true">[02]</span>
+                <span class="folder-tag" aria-hidden="true">./[carpeta]</span>
+              </div>
+
+              <h3>[Nom de la pràctica 2]</h3>
+
+              <div class="card-links">
+                <a href="./[carpeta]/index.html" class="btn-practice">
+                  <span class="arrow" aria-hidden="true">-&gt;</span> Veure pràctica
+                </a>
+                <a href="https://github.com/rubensanz7e7-arch/Git_A3D2-Classes1090" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                  Repositori ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- ========== TARGETA 3 (Plantilla per a la següent pràctica) ========== -->
+            <article id="pr3" class="card">
+              <div class="card-top">
+                <span class="card-index" aria-hidden="true">[03]</span>
+                <span class="folder-tag" aria-hidden="true">./[carpeta]</span>
+              </div>
+
+              <h3>[Nom de la pràctica 3]</h3>
+
+              <div class="card-links">
+                <a href="./[carpeta]/index.html" class="btn-practice">
+                  <span class="arrow" aria-hidden="true">-&gt;</span> Veure pràctica
+                </a>
+                <a href="https://github.com/rubensanz7e7-arch/Git_A3D2-Classes1090" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                  Repositori ↗
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+      </main>
+
+      <!-- ================= PEU DE PÀGINA ================= -->
+      <footer class="site-footer">
+        <div class="footer-ascii" aria-hidden="true">
+          /* ============================================================================ */
         </div>
-        <div class="footer-meta">
-          <p><strong>Curs acadèmic:</strong> 2026–2027</p>
-          <p>
-            <strong>Llicència:</strong> 
-            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca" target="_blank" rel="noopener noreferrer">
-              Creative Commons CC BY-NC-SA 4.0
-            </a>
-          </p>
+        <div class="footer-grid">
+          <div class="footer-info">
+            <p><span class="gold-text">AUTOR:</span> Rubén Sanz Miró</p>
+            <p><span class="gold-text">CONTACTE:</span> <a href="mailto:ruben.sanz.7e7@itb.cat">ruben.sanz.7e7@itb.cat</a></p>
+            <p><span class="gold-text">GITHUB:</span> <a href="https://github.com/rubensanz7e7-arch" target="_blank" rel="noopener noreferrer">github.com/rubensanz7e7-arch</a></p>
+          </div>
+          <div class="footer-meta">
+            <p><span class="gold-text">CURS ACADÈMIC:</span> 2026–2027</p>
+            <p>
+              <span class="gold-text">LLICÈNCIA:</span>
+              <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca" target="_blank" rel="noopener noreferrer">
+                Creative Commons CC BY-NC-SA 4.0
+              </a>
+            </p>
+          </div>
         </div>
-      </div>
+      </footer>
+
     </div>
-  </footer>
+  </div>
 
 </body>
 </html>
