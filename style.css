@@ -50,7 +50,7 @@ html {
 body {
   font-family: var(--font-sans);
   background-color: var(--bg-main);
-  background-image: radial-gradient(#152b20 1px, transparent 1px);
+  background-image: radial-gradient(#1c432f 1px, transparent 1px);
   background-size: 24px 24px;
   color: var(--text-main);
   line-height: 1.6;
@@ -170,12 +170,12 @@ a:focus-visible {
   gap: 0.35rem;
 }
 
-.sidebar-nav a {
+.sidebar-nav a:not(.sidebar-repo-btn) {
   display: flex;
   align-items: center;
   gap: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   color: var(--text-main);
   text-decoration: none;
   padding: 0.45rem 0.65rem;
@@ -190,10 +190,34 @@ a:focus-visible {
   font-weight: 700;
 }
 
-.sidebar-nav a:hover {
+.sidebar-nav a:not(.sidebar-repo-btn):hover {
   background-color: rgba(16, 185, 129, 0.12);
   border-left-color: var(--gold-primary);
   color: var(--gold-primary);
+}
+
+/* Botó del repositori general dins del nav */
+.sidebar-repo-btn {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--gold-primary);
+  background-color: var(--gold-soft);
+  border: 1px solid var(--gold-border);
+  padding: 0.6rem 0.85rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color var(--transition), color var(--transition), transform var(--transition);
+}
+
+.sidebar-repo-btn:hover {
+  background-color: var(--gold-primary);
+  color: var(--bg-sidebar);
+  transform: translateY(-2px);
 }
 
 /* Etiquetes acadèmiques a la part inferior de la barra lateral */
@@ -275,7 +299,7 @@ a:focus-visible {
   gap: 1.25rem;
 }
 
-/* Targeta minimalista (només nom + enllaç) */
+/* Targeta minimalista (només nom + enllaç a la pràctica) */
 .card {
   scroll-margin-top: 2rem;
   background-color: var(--bg-card);
@@ -318,37 +342,32 @@ a:focus-visible {
 
 .card h3 {
   font-family: var(--font-mono);
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   color: #ffffff;
   word-break: break-word;
 }
 
-/* Enllaços de la targeta */
+/* Enllaç únic a la pràctica */
 .card-links {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem;
   padding-top: 0.85rem;
   border-top: 1px solid var(--green-border);
 }
 
-.btn-practice,
-.btn-repo {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  text-decoration: none;
-  padding: 0.35rem 0.6rem;
-  border-radius: 5px;
-  transition: background-color var(--transition), color var(--transition);
-}
-
 .btn-practice {
+  width: 100%;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
   color: var(--green-bright);
   background-color: rgba(16, 185, 129, 0.08);
-  display: inline-flex;
+  border: 1px solid var(--green-border);
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  gap: 0.35rem;
+  transition: background-color var(--transition), color var(--transition), border-color var(--transition);
 }
 
 .btn-practice .arrow {
@@ -359,19 +378,12 @@ a:focus-visible {
 
 .btn-practice:hover {
   background-color: rgba(16, 185, 129, 0.2);
+  border-color: var(--green-primary);
   color: #ffffff;
 }
 
 .btn-practice:hover .arrow {
-  transform: translateX(3px);
-}
-
-.btn-repo {
-  color: var(--gold-primary);
-}
-
-.btn-repo:hover {
-  background-color: var(--gold-soft);
+  transform: translateX(4px);
 }
 
 /* ==========================================================================
@@ -445,6 +457,10 @@ a:focus-visible {
   .badges-list {
     flex-direction: row;
     flex-wrap: wrap;
+  }
+
+  .sidebar-repo-btn {
+    max-width: 260px;
   }
 
   .footer-meta {
