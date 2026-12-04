@@ -1,0 +1,48 @@
+html{
+    background-color: #0a9000;
+    color: white;
+}
+.menu{
+    list-style: none;
+    display: flex;
+    justify-content: end;
+    gap: 100%;
+    align-items: end;
+    flex-direction: row;
+    
+}
+.barra{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    margin: 0px;
+    background-color: #076100;
+}
+.menu a:link{
+    text-decoration: none;
+    color: white;
+}
+.menu a:visited {
+  color: white;
+}
+.trabajos{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 100px;
+}
+.paja{
+    PAdding: 20px 100px;
+
+}
+.tope{
+    position: sticky;
+    top: 0;
+}
+.bot{
+    position: sticky;
+    bottom: 0;
+}
